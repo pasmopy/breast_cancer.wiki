@@ -24,7 +24,7 @@
 
 ## Other tasks for incorporating gene expression levels
 
-1. Add weighting factors for each gene (prefix: `"w_"`) to [`name2idx/parameters.py`](https://github.com/pasmopy/breast_cancer/tree/master/models/breast/TCGA_3C_AALK_01A/name2idx/parameters.py)
+1. Add weighting factors for each gene (prefix: `"w_"`) to `name2idx/parameters.py`
 
    ```python
    from pasmopy import Model
