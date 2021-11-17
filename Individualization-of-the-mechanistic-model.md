@@ -15,11 +15,11 @@ Here, we use phospho-protein time-course datasets to train kinetic constants and
    Text2Model(os.path.join("models", "erbb_network.txt"), lang="julia").convert()
    ```
 
-1. Add time-series data to [`experimental_data.jl`](training/erbb_network_jl/experimental_data.jl)
+1. Add time-series data to [`experimental_data.jl`](https://github.com/pasmopy/breast_cancer/blob/master/training/erbb_network_jl/experimental_data.jl)
 
-1. Set an objective function to be minimized in [`fitness.jl`](training/erbb_network_jl/fitness.jl)
+1. Set an objective function to be minimized in [`fitness.jl`](https://github.com/pasmopy/breast_cancer/blob/master/training/erbb_network_jl/fitness.jl)
 
-1. Run [`optimize_parallel.sh`](training/optimize_parallel.sh)
+1. Run [`optimize_parallel.sh`](https://github.com/pasmopy/breast_cancer/blob/master/training/optimize_parallel.sh)
 
    ```bash
    $ mv erbb_network_jl training
