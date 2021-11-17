@@ -1,3 +1,5 @@
+The following packages are required for transcriptomic data integration, parameter estimation, patient-specific simulations, and result visualization.
+
 ## General:
 
 - Python >= 3.7
