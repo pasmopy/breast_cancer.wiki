@@ -1,0 +1,28 @@
+## General:
+
+- Python >= 3.7
+- Julia >= 1.5
+- R >= 4.0
+
+## Python:
+
+- [pasmopy==0.1.0](https://github.com/pasmopy/pasmopy)
+
+## Julia:
+
+- [BioMASS.jl==0.5.0](https://github.com/biomass-dev/BioMASS.jl)
+
+## R:
+
+- TCGAbiolinks
+- sva
+- biomaRt
+- ComplexHeatmap
+- viridisLite
+- dplyr
+- edgeR
+- sva
+- tibble
+- data.table
+- stringr
+- biomaRt
