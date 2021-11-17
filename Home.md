@@ -1,1 +1,1 @@
-Welcome to the breast_cancer wiki!
+Model-based stratification of breast cancer patients
