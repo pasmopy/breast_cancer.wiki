@@ -63,7 +63,7 @@
    weighting_factors.set_search_bounds()
    ```
 
-1. Edit [`set_search_param.py`](https://github.com/pasmopy/breast_cancer/tree/master/models/breast/TCGA_3C_AALK_01A/set_search_param.py)
+1. Edit `set_search_param.py`
 
    ```python
    import os
