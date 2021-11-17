@@ -1,5 +1,7 @@
 **Table of contents**
 
+* [[Manual installation of package requirements]]
+
 * [[Integration of TCGA and CCLE data]]
 
 * [[Construction of a comprehensive model of the ErbB signaling network]]
