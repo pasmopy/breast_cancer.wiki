@@ -1,2 +1,1 @@
-* [[Table of contents]]
-  * [[Integration of TCGA and CCLE data]]
+* [[Integration of TCGA and CCLE data]]
