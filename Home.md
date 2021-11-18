@@ -4,12 +4,12 @@
 
 🚀 **Getting Started**
 
-* [[Integration of TCGA and CCLE data]]
+1. [[Integration of TCGA and CCLE data]]
 
-* [[Construction of a comprehensive model of the ErbB signaling network]]
+1. [[Construction of a comprehensive model of the ErbB signaling network]]
 
-* [[Individualization of the mechanistic model]]
+1. [[Individualization of the mechanistic model]]
 
-* [[Subtype classification based on the ErbB signaling dynamics]]
+1. [[Subtype classification based on the ErbB signaling dynamics]]
 
-* [[Investigation of patient-specific pathway activities]]
+1. [[Investigation of patient-specific pathway activities]]
