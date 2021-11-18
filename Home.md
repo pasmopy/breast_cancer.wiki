@@ -1,8 +1,8 @@
-**Requirements**
+📝 **Requirements**
 
 * [[Manual installation of package requirements]]
 
-**Table of contents**
+🚀 **Getting Started**
 
 * [[Integration of TCGA and CCLE data]]
 
