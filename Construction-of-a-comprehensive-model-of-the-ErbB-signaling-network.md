@@ -1,6 +1,6 @@
 ## From text into executable models
 
-1. Use [`pasmopy.Text2Model`](https://pasmopy.readthedocs.io/en/latest/model_development.html) to build a mechanistic model
+1. Use [**pasmopy.Text2Model**](https://pasmopy.readthedocs.io/en/latest/model_development.html) to build a mechanistic model
 
    ```python
    import os
