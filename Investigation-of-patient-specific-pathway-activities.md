@@ -11,7 +11,7 @@
   import models.breast
 
 
-  TCGA_ID = [
+  TNBC_ID = [
       l.strip() for l in Path("models", "breast", "selected_tnbc.txt").read_text("utf-8").splitlines()
   ]
   analyses = PatientModelAnalyses(
