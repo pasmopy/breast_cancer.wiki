@@ -9,6 +9,7 @@ The following packages are required for transcriptomic data integration, paramet
 ## Python:
 
 - [pasmopy==0.1.0](https://github.com/pasmopy/pasmopy)
+- [biomass>=0.5.2,<0.6](https://github.com/biomass-dev/biomass)
 
 ## Julia:
 
