@@ -21,6 +21,7 @@
           "metric": "maximum", "style": "heatmap", "options": {"excluded_initials": ["PIP2"]}
       },
   )
+  analyses.run()
   ```
 
 ## Drug response data analysis
